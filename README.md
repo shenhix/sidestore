@@ -1,0 +1,2 @@
+# sidestore
+Anisette server list
